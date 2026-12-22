@@ -102,6 +102,14 @@ Active development for the international round in Malaysia (autonomous vision/Li
 
 ## Team & Mentorship
 - **Faculty Mentor / PIC:** `[Mentor Name]`
+
+Later, When You Have Your Pi 5 Back
+Switch to main (git checkout main), overwrite raspberry_pi/src/arm_limits.json, verify current_limit / profile_vel / profile_acc in agribot_3dxl_rc.py, update raspberry_pi/requirements.txt with exact pip freeze versions, then run:
+
+PowerShell
+git add raspberry_pi/
+git commit -m "Sync verified Pi 5 calibration limits and package versions"
+git push origin main
 - **Team Members:** `[Name 1 (@github)]`, `[Name 2 (@github)]`, `[Name 3 (@github)]`, `[Name 4 (@github)]`
 - **Institution:** Robotics Club, IIITDM Kancheepuram
 
