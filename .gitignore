@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Arduino / PlatformIO build outputs
+*.hex
+*.elf
+*.bin
+*.o
+build/
+.pio/
+
+# Secrets & local configs
+.env
+*.pem
+*.key
+id_rsa*
+wifi*.conf
+wpa_supplicant.conf
+secrets.h
+secrets.py
+
+# Private / funding documents (keep out of public GitHub)
+*funding*
+*sponsor*
+*budget*
+*invoice*
+*proposal*
+*medical*
+
+# Large raw videos & SD card images
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.img
+*.iso
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp

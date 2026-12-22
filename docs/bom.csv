@@ -1,0 +1,13 @@
+Subsystem,Component,Quantity,Role
+Compute,Raspberry Pi 5,1,Manipulator control & iBUS parsing
+Compute,Arduino Mega 2560,1,Real-time base drive & <5A power capping
+RC Link,FlySky FS-i6 Transmitter,1,Wireless manual control (Mode 2)
+RC Link,FlySky FS-iA10B Receiver,1,iBUS digital output receiver
+Manipulator,Dynamixel XM540-W270-R,3,Shoulder (ID 3) / Elbow (ID 2) / Gripper (ID 1)
+Manipulator,ROBOTIS U2D2 + U2D2 Power Hub,1,USB-to-TTL bridge and 12V servo distribution
+Drivetrain,12V OG555 50RPM Geared DC Motor,2,Skid-steer drive motors
+Drivetrain,ElectroCraze 20D-BD v2 Dual Brushed ESC,1,RC-controlled dual DC motor driver
+Power,3S LiPo Battery (11.1V nominal),1,Main 12V actuation bus
+Power,PDB-XT60 + Red E-Stop + 6A Blade Fuse,1,Power distribution and over-current protection
+Power,USB-C Powerbank,1,Isolated 5V logic power for Pi 5 and Mega
+Structure,Aluminum Extrusion Frame & Links,1 set,Foldable 450x450x450 mm chassis & arm

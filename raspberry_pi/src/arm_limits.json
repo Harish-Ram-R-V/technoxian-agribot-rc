@@ -1,0 +1,21 @@
+{
+  "calibrated": false,
+  "gripper": {
+    "id": 1,
+    "min_tick": 0,
+    "max_tick": 0,
+    "invert": false
+  },
+  "elbow": {
+    "id": 2,
+    "min_tick": 0,
+    "max_tick": 0,
+    "invert": false
+  },
+  "shoulder": {
+    "id": 3,
+    "min_tick": 0,
+    "max_tick": 0,
+    "invert": false
+  }
+}

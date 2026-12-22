@@ -1,0 +1,15 @@
+[Unit]
+Description=AgriBot 3-DOF Dynamixel Manipulator RC Controller
+After=local-fs.target
+
+[Service]
+Type=simple
+User=robotics
+WorkingDirectory=/home/robotics/arm_control
+Environment="PYTHONUNBUFFERED=1"
+ExecStart=/home/robotics/robotics_env/bin/python3 /home/robotics/arm_control/agribot_3dxl_rc.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
